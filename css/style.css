@@ -228,7 +228,8 @@ p { margin: 0; }
 
 .entry {
   display: grid; grid-template-columns: 1.85fr 1fr; gap: 36px; align-items: start;
-  margin: 0 38px; padding: 70px 0 80px;
+  /* On very wide screens, keep each project block to a readable width, centred. */
+  margin: 0 max(38px, calc((100% - 1520px) / 2)); padding: 70px 0 80px;
   border-bottom: 1px solid var(--rule);
 }
 .entry:last-child { border-bottom: 0; }
@@ -267,8 +268,6 @@ p { margin: 0; }
 .contain img { object-fit: contain !important; background: #222; }
 
 /* Specific layouts */
-.media figure.pim-extra { width: 200px; aspect-ratio: 200 / 160; margin-top: 28px; }
-.pim-grid { max-width: 780px; }
 .meta-grid { grid-template-columns: repeat(4, 1fr); align-items: start; }
 .meta-grid .portrait { aspect-ratio: 3 / 4.6; }
 .meta-grid .square { aspect-ratio: 1.25; }
@@ -280,8 +279,6 @@ p { margin: 0; }
 .evil-eye .circle { border-radius: 50%; aspect-ratio: 1; background: transparent; }
 .evil-eye .circle img { object-fit: contain; }
 .azereo { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; }
-.azereo-sheets { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 40px; }
-.azereo-sheets figure { aspect-ratio: 800 / 1088; }
 .bluebeam { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; align-items: start; }
 .bluebeam figure { aspect-ratio: 1.36; background: #fff; }
 .bluebeam figure img { object-fit: contain; background: #fff; }
@@ -373,7 +370,6 @@ p { margin: 0; }
 
   .entry, .entry.text-left { grid-template-columns: 1fr; margin: 0 20px; padding: 60px 0; }
   .entry-text, .entry.text-left .entry-text { order: -1; text-align: left; }
-  .media figure.pim-extra { margin-top: 20px; }
   .meta-grid { grid-template-columns: repeat(2, 1fr); }
   .bluebeam { grid-template-columns: 1fr; }
   .bluebeam figure:nth-child(n) { margin-top: 0; }
