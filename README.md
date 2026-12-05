@@ -18,8 +18,8 @@ A plain HTML/CSS/JS site with no build step. Upload the contents of this folder 
 - **New project:** copy an `<article class="entry">` block in `game-work.html` or `personal-work.html`, give it a unique `id`, and add a matching thumbnail link on the Home page (thumbnails live in `assets/img/thumbs/`). Add `text-left` to put the text on the left, and use `frame-cyan` or `frame-pink` for the image borders.
 - **Resume:** replace `AY-Resume.pdf` and keep the same filename.
 
+## Publishing
+The site is hosted on GitHub Pages from the `main` branch of `Amir-You/Amir-You.github.io`, at https://amir-you.github.io. To update it, commit your changes in this folder and `git push`; the live site refreshes within a minute or two.
+
 ## Preview locally
-```
-python -m http.server 8080
-```
-Then open http://localhost:8080.
+From the folder above this one, run `python serve.py 8080`, then open http://localhost:8080. (Python's plain `http.server` works too, but you can't scrub through videos with it.)
