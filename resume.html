@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resume | AmirY Game Portfolio</title>
+  <meta name="description" content="Resume of Amir Youssef, Level Designer.">
+  <link rel="icon" href="assets/icons/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Azeret+Mono:wght@400;500&family=Space+Grotesk:wght@400;500&family=Chakra+Petch:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="resume" id="top">
+  <header id="site-header"></header>
+
+  <main class="resume-page">
+    <div class="resume-bar">
+      <h1>Resume<span class="dot">.</span></h1>
+      <a class="btn" href="AY-Resume.pdf" download="Amir-Youssef-Resume.pdf">Download PDF</a>
+    </div>
+    <div id="resume-pages" class="resume-pages" aria-label="Resume">
+      <p class="resume-status">Loading resume…</p>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="js/main.js"></script>
+  <!-- PDF.js draws the PDF onto the page, so it shows the same in every browser
+       (including ones set to download PDFs instead of opening them). -->
+  <script src="https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js"></script>
+  <script>
+    (async () => {
+      const box = document.getElementById("resume-pages");
+      const fail = () => {
+        box.innerHTML = '<p class="resume-status">The resume could not be displayed here. <a href="AY-Resume.pdf">Open the PDF</a> instead.</p>';
+      };
+      if (!window.pdfjsLib) return fail();
+      pdfjsLib.GlobalWorkerOptions.workerSrc = "https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.worker.min.js";
+      try {
+        const pdf = await pdfjsLib.getDocument("AY-Resume.pdf").promise;
+        box.innerHTML = "";
+        const scale = Math.min(2.5, Math.max(1.5, window.devicePixelRatio * 1.25));
+        for (let n = 1; n <= pdf.numPages; n++) {
+          const page = await pdf.getPage(n);
+          const viewport = page.getViewport({ scale });
+          const canvas = document.createElement("canvas");
+          canvas.width = viewport.width;
+          canvas.height = viewport.height;
+          canvas.className = "resume-sheet";
+          const sheet = document.createElement("div");
+          sheet.className = "resume-sheet-wrap";
+          sheet.appendChild(canvas);
+          box.appendChild(sheet);
+          await page.render({ canvasContext: canvas.getContext("2d"), viewport }).promise;
+          // The canvas is only a picture, so lay real links over the PDF's own link areas.
+          const [px0, py0, px1, py1] = page.view;
+          const pw = px1 - px0, ph = py1 - py0;
+          for (const a of await page.getAnnotations()) {
+            if (a.subtype !== "Link" || !a.url) continue;
+            const [x0, y0, x1, y1] = a.rect;
+            const link = document.createElement("a");
+            link.className = "resume-link";
+            const email = a.url.startsWith("mailto:") ? a.url.slice(7).split("?")[0] : null;
+            // Email links open a Gmail compose window in a new tab, like the rest of the site.
+            link.href = email
+              ? `https://mail.google.com/mail/?view=cm&fs=1&to=${email}&su=Portfolio%20Inquiry`
+              : a.url;
+            link.target = "_blank";
+            link.rel = "noopener";
+            link.setAttribute("aria-label", email || a.url);
+            Object.assign(link.style, {
+              left: ((Math.min(x0, x1) - px0) / pw) * 100 + "%",
+              top: ((py1 - Math.max(y0, y1)) / ph) * 100 + "%",
+              width: (Math.abs(x1 - x0) / pw) * 100 + "%",
+              height: (Math.abs(y1 - y0) / ph) * 100 + "%",
+            });
+            sheet.appendChild(link);
+          }
+        }
+      } catch (e) {
+        console.error(e);
+        fail();
+      }
+    })();
+  </script>
+</body>
+</html>

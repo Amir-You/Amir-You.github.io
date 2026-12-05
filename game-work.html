@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Game Work | AmirY Game Portfolio</title>
+  <meta name="description" content="Game projects, level design, motion capture and Metahumans by Amir Youssef, Level Designer.">
+  <link rel="icon" href="assets/icons/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Azeret+Mono:wght@400;500&family=Space+Grotesk:wght@400;500&family=Chakra+Petch:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="game-work" id="top">
+  <header id="site-header"></header>
+
+  <main>
+    <section class="page-hero">
+      <h1>Game Work<span class="dot">.</span></h1>
+      <p class="page-lede">Levels, games, motion capture, and characters I've built in Unreal Engine and Unity, solo and in teams.</p>
+      <nav class="tabs" aria-label="Game work projects">
+        <a href="#portal-quest">Portal Quest</a>
+        <a href="#pims-cloud-adventure">Pim's Cloud Adventure</a>
+        <a href="#valorant-breeze-mid-level-blockout">Valorant Blockout</a>
+        <a href="#jinx-vs-ekko-bridge-fight-motion-capture">Jinx vs Ekko</a>
+        <a href="#spellistics">Spellistics</a>
+        <a href="#vfx">Visual Effects</a>
+        <a href="#uefn-fall-guys-level">Fall Guys Level</a>
+        <a href="#metahumans">Metahumans</a>
+        <a href="#alien-game">Alien Game</a>
+        <a href="#household-havoc">Household Havoc</a>
+      </nav>
+    </section>
+
+    <section class="gallery-section" id="projects">
+      <article id="portal-quest" class="entry text-left">
+        <div class="entry-text" style="padding-top: 90px">
+          <h3 class="cyan">Portal Quest</h3>
+          <p class="tags">Level design · Traversal · Unreal Engine</p>          <p>A traversal level: the player spawns through a portal into a cave and has to find a way out, reaching the exit portal at the end of the level.</p>
+          <p>I built everything in the level myself: the level design, the lighting, and the interactive elements like buttons, switches, and doors. Character movement comes from the <a href="https://fab.com/s/46a85e1ef0c5" target="_blank" rel="noopener">Game Animation Sample</a> on Fab.</p>
+          <p>Project files on <a href="https://github.com/Amir-You/GameAnimationSample---Copy" target="_blank" rel="noopener">GitHub</a>.</p>
+        </div>
+        <div class="media cols-2 ar-16-9">
+          <figure class="frame-cyan no-zoom" style="aspect-ratio: 16/9; grid-column: span 2">
+            <video controls playsinline preload="metadata" poster="assets/video/portal-quest-poster.webp" aria-label="Portal Quest gameplay playthrough">
+              <source src="assets/video/portal-quest.mp4" type="video/mp4">
+            </video>
+          </figure>
+          <figure class="frame-cyan"><img src="assets/img/portal-quest/start-screen.webp" alt="Portal Quest start screen" loading="lazy"></figure>
+          <figure class="frame-cyan"><img src="assets/img/portal-quest/3.webp" alt="Cave level from above" loading="lazy"></figure>
+          <figure class="frame-cyan"><img src="assets/img/portal-quest/4.webp" alt="Purple crystal corridor" loading="lazy"></figure>
+          <figure class="frame-cyan"><img src="assets/img/portal-quest/5.webp" alt="Glowing lava orb" loading="lazy"></figure>
+          <figure class="frame-cyan"><img src="assets/img/portal-quest/6.webp" alt="Torch-lit cave walkway" loading="lazy"></figure>
+          <figure class="frame-cyan"><img src="assets/img/portal-quest/2.webp" alt="Player walking toward the exit portal" loading="lazy"></figure>
+        </div>
+      </article>
+
+      <article id="pims-cloud-adventure" class="entry">
+        <div>
+          <div class="media cols-2 ar-16-9 pim-grid">
+            <figure class="frame-pink"><img src="assets/img/pim/2.webp" alt="Pim in front of the Ogre's lair" loading="lazy"></figure>
+            <figure class="frame-pink"><img src="assets/img/pim/1.webp" alt="Pim on a cloud island" loading="lazy"></figure>
+            <figure class="frame-pink"><img src="assets/img/pim/4.webp" alt="Lava cave level" loading="lazy"></figure>
+            <figure class="frame-pink"><img src="assets/img/pim/3.webp" alt="Cave corridor level" loading="lazy"></figure>
+          </div>
+        </div>
+        <div class="entry-text">
+          <h3 class="pink title-case">Pim’s Cloud Adventure</h3>
+          <p class="tags">Team project · Platformer · Unreal Engine</p>          <p>A single-player platformer based on Pim from <em>Smiling Friends</em>, which I worked on with a team. Guide Pim through a series of levels to reach the Ogre's lair and make him smile. Play it on <a href="https://smiling-sky-friends.itch.io/pims-cloud-island-adventure" target="_blank" rel="noopener">itch.io</a>.</p>
+          <p>My role: level design, the Metahuman models and their animation, audio, and some Blueprint scripting.</p>
+          <div class="media"><figure class="frame-pink pim-extra"><img src="assets/img/pim/ogre.webp" alt="The Ogre Metahuman" loading="lazy"></figure></div>
+        </div>
+      </article>
+
+      <article id="valorant-breeze-mid-level-blockout" class="entry text-left">
+        <div class="entry-text">
+          <h3 class="purple">Valorant Breeze Mid Level Blockout</h3>
+          <p class="tags">Level design · Blockout · Unreal Engine</p>          <p>A blockout of Mid on Valorant's Breeze map, built from a set of reference screenshots I captured in-game.</p>
+        </div>
+        <div class="media" style="grid-template-columns: 1fr 1fr; align-items: start">
+          <figure class="frame-purple no-zoom" style="aspect-ratio: 16/9; grid-column: span 2">
+            <video controls muted playsinline preload="metadata" poster="assets/video/valorant-breeze-poster.webp" aria-label="Walkthrough of the Breeze mid blockout in Unreal Engine">
+              <source src="assets/video/valorant-breeze.mp4" type="video/mp4">
+            </video>
+          </figure>
+          <figure class="frame-purple" style="aspect-ratio: 1.32; grid-row: span 2"><img src="assets/img/valorant/blockout.webp" alt="Breeze mid blockout" loading="lazy"></figure>
+          <figure class="frame-purple" style="aspect-ratio: 1.9"><img src="assets/img/valorant/reference.webp" alt="Breeze mid in-game reference" loading="lazy"></figure>
+          <figure class="frame-purple" style="aspect-ratio: 1.6"><img src="assets/img/valorant/reference-shots.webp" alt="In-game reference screenshots" loading="lazy"></figure>
+        </div>
+      </article>
+
+      <article id="jinx-vs-ekko-bridge-fight-motion-capture" class="entry">
+        <div>
+          <div class="media" style="margin-bottom: 14px">
+            <figure class="frame-cyan no-zoom" style="aspect-ratio: 16/9">
+              <video controls playsinline preload="metadata" poster="assets/video/jinx-ekko-poster.webp" aria-label="Jinx vs Ekko bridge fight, final cinematic">
+                <source src="assets/video/jinx-ekko.mp4" type="video/mp4">
+              </video>
+            </figure>
+          </div>
+          <div class="media cols-3 ar-16-9">
+            <figure class="frame-cyan no-zoom" style="aspect-ratio: 16/9">
+              <video muted loop playsinline preload="none" data-autoplay poster="assets/video/jinx-motionbuilder-poster.webp" aria-label="Cleaning up Jinx's motion capture in MotionBuilder">
+                <source src="assets/video/jinx-motionbuilder.mp4" type="video/mp4">
+              </video>
+            </figure>
+            <figure class="frame-cyan"><img src="assets/img/jinx-ekko/4.webp" alt="Jinx vs Ekko shot" loading="lazy"></figure>
+            <figure class="frame-cyan"><img src="assets/img/jinx-ekko/3.webp" alt="Jinx vs Ekko shot" loading="lazy"></figure>
+          </div>
+          <div class="media cols-3 ar-16-9" style="margin-top: 14px">
+            <figure class="frame-cyan"><img src="assets/img/jinx-ekko/2.webp" alt="Jinx vs Ekko shot" loading="lazy"></figure>
+            <figure class="frame-cyan"><img src="assets/img/jinx-ekko/1.webp" alt="Jinx vs Ekko shot" loading="lazy"></figure>
+            <figure class="frame-cyan"><img src="assets/img/jinx-ekko/5.webp" alt="Jinx vs Ekko shot" loading="lazy"></figure>
+          </div>
+        </div>
+        <div class="entry-text">
+          <h3 class="cyan">Jinx vs Ekko Bridge Fight Motion Capture</h3>
+          <p class="tags">Team project · Motion capture · MotionBuilder, Unreal Engine</p>          <p>A team motion capture project recreating the Jinx vs Ekko bridge fight. I performed Jinx's motion capture, cleaned up the animation in MotionBuilder, and brought it into Unreal Engine, where we edited the shots to match the reference video as closely as possible.</p>
+        </div>
+      </article>
+
+      <article id="spellistics" class="entry text-left">
+        <div class="entry-text">
+          <h3 class="pink">Spellistics</h3>
+          <p class="tags">In development | Team project · Unreal Engine · Blender</p>
+          <p>A fast-paced quick-swap action platformer that my team, Mage Trigger, is building in Unreal Engine. It follows three wizards whose magic has been mostly sealed away, forcing them to pick up guns to save the world and win their powers back.</p>
+          <p>We're early in development, and my work so far covers populating levels, modeling and texturing 3D assets, and creating VFX for the character abilities, which I hook into gameplay through Blueprints.</p>
+        </div>
+        <div>
+          <div class="media cols-2">
+            <figure class="frame-pink contain white" style="aspect-ratio: 2/1"><img src="assets/img/spellistics/logo.webp" alt="Spellistics logo" loading="lazy"></figure>
+            <figure class="frame-pink contain white" style="aspect-ratio: 2/1"><img src="assets/img/spellistics/magetrigger-1.webp" alt="MageTrigger title concept" loading="lazy"></figure>
+          </div>
+          <div class="media cols-4" style="margin-top: 14px">
+            <figure class="frame-pink" style="aspect-ratio: 3/4"><img src="assets/img/spellistics/character.webp" alt="Character model" loading="lazy"></figure>
+            <figure class="frame-pink contain blender" style="aspect-ratio: 3/4"><img src="assets/img/spellistics/minigun.webp" alt="Minigun model" loading="lazy"></figure>
+            <figure class="frame-pink contain blender" style="aspect-ratio: 3/4"><img src="assets/img/spellistics/revolver.webp" alt="Revolver model" loading="lazy"></figure>
+            <figure class="frame-pink contain blender" style="aspect-ratio: 3/4"><img src="assets/img/spellistics/shotgun.webp" alt="Shotgun model" loading="lazy"></figure>
+          </div>
+        </div>
+      </article>
+
+      <article id="vfx" class="entry">
+        <div class="media cols-2">
+          <figure class="frame-purple no-zoom" style="aspect-ratio: 16/9">
+            <video muted loop playsinline preload="none" data-autoplay poster="assets/video/vfx-spectral-poster.webp" aria-label="Spectral ghost effect">
+              <source src="assets/video/vfx-spectral.mp4" type="video/mp4">
+            </video>
+          </figure>
+          <figure class="frame-purple no-zoom" style="aspect-ratio: 16/9">
+            <video muted loop playsinline preload="none" data-autoplay poster="assets/video/vfx-projectile-poster.webp" aria-label="Ice projectile ability effect">
+              <source src="assets/video/vfx-projectile.mp4" type="video/mp4">
+            </video>
+          </figure>
+          <figure class="frame-purple no-zoom" style="aspect-ratio: 16/9">
+            <video muted loop playsinline preload="none" data-autoplay poster="assets/video/vfx-brute-poster.webp" aria-label="Shockwave and attack trail effects">
+              <source src="assets/video/vfx-brute.mp4" type="video/mp4">
+            </video>
+          </figure>
+          <figure class="frame-purple no-zoom" style="aspect-ratio: 16/9">
+            <video muted loop playsinline preload="none" data-autoplay poster="assets/video/vfx-fire-demon-poster.webp" aria-label="Balrog fire and smoke effects">
+              <source src="assets/video/vfx-fire-demon.mp4" type="video/mp4">
+            </video>
+          </figure>
+        </div>
+        <div class="entry-text">
+          <h3 class="purple">Visual Effects</h3>
+          <p class="tags">VFX · Unity</p>
+          <p>Effects I built for characters and abilities: a spectral ghost, an ice projectile, shockwave and attack trail effects, and fire and smoke effects for a Balrog from <em>The Lord of the Rings</em>.</p>
+        </div>
+      </article>
+
+      <article id="uefn-fall-guys-level" class="entry text-left">
+        <div class="entry-text">
+          <h3 class="cyan">Fall Guys Level</h3>
+          <p class="tags">In development | Level design · UEFN</p>
+          <p>A Fall Guys obstacle course level I'm currently building in Unreal Editor for Fortnite (UEFN).</p>
+          <p>I'm now adding functionality for more obstacles, along with a proper victory condition and a leaderboard.</p>
+        </div>
+        <div>
+          <div class="media">
+            <figure class="frame-cyan no-zoom" style="aspect-ratio: 16/9">
+              <video controls playsinline preload="metadata" poster="assets/video/fall-guys-poster.webp" aria-label="Fall Guys level playthrough">
+                <source src="assets/video/fall-guys.mp4" type="video/mp4">
+              </video>
+            </figure>
+          </div>
+          <div class="media" style="margin-top: 14px">
+            <figure class="frame-cyan" style="aspect-ratio: 1680/873"><img src="assets/img/fall-guys/overview.webp" alt="Overview of the whole Fall Guys course" loading="lazy"></figure>
+          </div>
+        </div>
+      </article>
+
+      <article id="metahumans" class="entry">
+        <div class="meta">
+          <div class="media" style="grid-template-columns: 1.778fr 1.778fr 1.252fr">
+            <figure class="frame-pink no-zoom" style="aspect-ratio: 16/9">
+              <video muted loop playsinline preload="none" data-autoplay poster="assets/video/metahuman-mocap-poster.webp" aria-label="Motion capture playing on several Metahumans">
+                <source src="assets/video/metahuman-mocap.mp4" type="video/mp4">
+              </video>
+            </figure>
+            <figure class="frame-pink no-zoom" style="aspect-ratio: 16/9">
+              <video muted loop playsinline preload="none" data-autoplay poster="assets/video/metahuman-ogre-dance-poster.webp" aria-label="Ogre Metahuman dancing">
+                <source src="assets/video/metahuman-ogre-dance.mp4" type="video/mp4">
+              </video>
+            </figure>
+            <figure class="frame-pink no-zoom" style="aspect-ratio: 1352/1080">
+              <video muted loop playsinline preload="none" data-autoplay poster="assets/video/metahuman-face-poster.webp" aria-label="Metahuman facial animation">
+                <source src="assets/video/metahuman-face.mp4" type="video/mp4">
+              </video>
+            </figure>
+          </div>
+          <div class="media" style="grid-template-columns: 1.5fr 0.88fr 0.78fr; margin-top: 14px">
+            <figure class="frame-pink" style="aspect-ratio: 1.5"><img src="assets/img/metahumans/duo.webp" alt="Jinx and Ekko Metahumans on set" loading="lazy"></figure>
+            <figure class="frame-pink" style="aspect-ratio: 0.88"><img src="assets/img/metahumans/ogre-body.webp" alt="Ogre Metahuman full body" loading="lazy"></figure>
+            <figure class="frame-pink" style="aspect-ratio: 0.78"><img src="assets/img/metahumans/man.webp" alt="Metahuman in T-shirt" loading="lazy"></figure>
+          </div>
+          <div class="media" style="grid-template-columns: 1.23fr 0.87fr 1.07fr; margin-top: 14px">
+            <figure class="frame-pink" style="aspect-ratio: 1.23"><img src="assets/img/metahumans/ogre-smile.webp" alt="Ogre Metahuman smiling" loading="lazy"></figure>
+            <figure class="frame-pink" style="aspect-ratio: 0.87"><img src="assets/img/metahumans/ogre-closeup.webp" alt="Ogre Metahuman close-up" loading="lazy"></figure>
+            <figure class="frame-pink" style="aspect-ratio: 1.07"><img src="assets/img/metahumans/ekko.webp" alt="Ekko Metahuman" loading="lazy"></figure>
+          </div>
+          <div class="media" style="grid-template-columns: 0.61fr 0.66fr 0.71fr 0.735fr; margin-top: 14px">
+            <figure class="frame-pink" style="aspect-ratio: 0.61"><img src="assets/img/metahumans/ogre-hoodie.webp" alt="Ogre Metahuman in hoodie" loading="lazy"></figure>
+            <figure class="frame-pink" style="aspect-ratio: 0.66"><img src="assets/img/metahumans/goblin.webp" alt="Goblin Metahuman" loading="lazy"></figure>
+            <figure class="frame-pink" style="aspect-ratio: 0.71"><img src="assets/img/metahumans/jinx-outdoor.webp" alt="Jinx Metahuman outdoors" loading="lazy"></figure>
+            <figure class="frame-pink" style="aspect-ratio: 0.735"><img src="assets/img/metahumans/jinx-studio.webp" alt="Jinx Metahuman in studio" loading="lazy"></figure>
+          </div>
+        </div>
+        <div class="entry-text">
+          <h3 class="pink">Metahumans</h3>
+          <p class="tags">Characters · Unreal Engine, LiveLink</p>          <p>Metahumans I created and customized for projects like Pim's Cloud Adventure and the Jinx vs Ekko bridge fight, including experiments with LiveLink and Metahuman Animator in Unreal Engine.</p>
+        </div>
+      </article>
+
+      <article id="alien-game" class="entry text-left">
+        <div class="entry-text">
+          <h3 class="purple">Alien Game</h3>
+          <p class="tags">Level design · Unity</p>          <p>My first full level in Unity. You play as an alien I modeled, rigged, textured, and animated, on a mission to smash the evil barrels invading his planet.</p>
+        </div>
+        <div style="padding: 0 0 0 8%">
+          <div class="media">
+            <figure class="frame-purple no-zoom" style="aspect-ratio: 16/9">
+              <video muted loop playsinline preload="none" data-autoplay poster="assets/video/alien-gameplay-poster.webp" aria-label="Alien Game gameplay">
+                <source src="assets/video/alien-gameplay.mp4" type="video/mp4">
+              </video>
+            </figure>
+          </div>
+          <div class="media cols-2" style="margin-top: 14px">
+            <figure class="frame-purple" style="aspect-ratio: 16/9"><img src="assets/img/alien/1.webp" alt="Alien Game level" loading="lazy"></figure>
+            <figure class="frame-purple no-zoom" style="aspect-ratio: 16/9">
+              <video muted loop playsinline preload="none" data-autoplay poster="assets/video/alien-barrel-poster.webp" aria-label="The alien walking up to a giant barrel">
+                <source src="assets/video/alien-barrel.mp4" type="video/mp4">
+              </video>
+            </figure>
+          </div>
+        </div>
+      </article>
+
+      <article id="household-havoc" class="entry">
+        <div style="padding: 0 8%">
+          <div class="media"><figure class="frame-cyan" style="aspect-ratio: 1687/1013"><img src="assets/img/house-havoc/cards.webp" alt="Household Havoc card sheet" loading="lazy"></figure></div>
+          <div class="media" style="margin-top: 14px"><figure class="frame-cyan no-zoom" style="aspect-ratio: 16/9">
+            <video muted loop playsinline preload="none" data-autoplay poster="assets/video/household-havoc-poster.webp" aria-label="Household Havoc deck being dealt out in Tabletop Simulator">
+              <source src="assets/video/household-havoc.mp4" type="video/mp4">
+            </video>
+          </figure></div>
+        </div>
+        <div class="entry-text">
+          <h3 class="cyan">Household Havoc</h3>
+          <p class="tags">Card game · Design &amp; illustration · Photoshop</p>          <p>A card game I designed and illustrated around everyday household items, each with Pokémon-style type strengths and weaknesses. Playable in <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3107579485" target="_blank" rel="noopener">Tabletop Simulator on Steam</a>.</p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
